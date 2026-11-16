@@ -14,10 +14,10 @@
       "revision_creation_time": "2026-09-29T17:31:50Z"
     },
     "android_hardware_oplus:lineage-23.2": {
-      "version": "20260928.172343",
-      "revision": "b1dc1db2df55601e4125abfdc3bc3f273f3ecb2e",
-      "url": "https://github.com/LineageOS/android_hardware_oplus/commit/b1dc1db2df55601e4125abfdc3bc3f273f3ecb2e",
-      "revision_creation_time": "2026-09-28T17:23:43Z"
+      "version": "20261115.122639",
+      "revision": "15bbc9090464b9a6504b592cbf7ba99fd88a92ba",
+      "url": "https://github.com/LineageOS/android_hardware_oplus/commit/15bbc9090464b9a6504b592cbf7ba99fd88a92ba",
+      "revision_creation_time": "2026-11-15T12:26:39Z"
     },
     "android_kernel_oneplus_sm8750-devicetrees:lineage-23.2": {
       "version": "20260928.235137",
