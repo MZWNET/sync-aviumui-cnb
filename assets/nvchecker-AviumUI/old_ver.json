@@ -50,10 +50,10 @@
       "revision_creation_time": "2026-01-26T13:50:18Z"
     },
     "android_frameworks_native:avium-16.2": {
-      "version": "20260922.233150",
-      "revision": "4a3fb78292645131e71a4ccb553e8f215c83f074",
-      "url": "https://github.com/AviumUI/android_frameworks_native/commit/4a3fb78292645131e71a4ccb553e8f215c83f074",
-      "revision_creation_time": "2026-09-22T23:31:50Z"
+      "version": "20261206.081329",
+      "revision": "fbbd1098a6d16f05965584836140d6b9f489f0e5",
+      "url": "https://github.com/AviumUI/android_frameworks_native/commit/fbbd1098a6d16f05965584836140d6b9f489f0e5",
+      "revision_creation_time": "2026-12-06T08:13:29Z"
     },
     "android_frameworks_opt_telephony:avium-16.2": {
       "version": "20260607.065140",
@@ -74,10 +74,10 @@
       "revision_creation_time": "2026-09-25T13:31:25Z"
     },
     "android_manifests:avium-16.2": {
-      "version": "20260922.100924",
-      "revision": "fd49fd5b9898adbd0babb17089e59e990785dbed",
-      "url": "https://github.com/AviumUI/android_manifests/commit/fd49fd5b9898adbd0babb17089e59e990785dbed",
-      "revision_creation_time": "2026-09-22T10:09:24Z"
+      "version": "20261206.152716",
+      "revision": "272e166258a935c13da337c48ef80ed9ed82b24a",
+      "url": "https://github.com/AviumUI/android_manifests/commit/272e166258a935c13da337c48ef80ed9ed82b24a",
+      "revision_creation_time": "2026-12-06T15:27:16Z"
     },
     "android_packages_apps_AviumFreeWindow:avium-16.2": {
       "version": "20260425.124051",
@@ -97,11 +97,23 @@
       "url": "https://github.com/AviumUI/android_packages_apps_AviumLyricBarCore/commit/57bb8a51de9243085afd257dc386ffcedcc5a44d",
       "revision_creation_time": "2026-03-03T10:08:56Z"
     },
+    "android_packages_apps_AviumPermission:avium-16.2": {
+      "version": "20261206.152925",
+      "revision": "61beb4c47813ce0f64d12e1daf98c90b815f8ef2",
+      "url": "https://github.com/AviumUI/android_packages_apps_AviumPermission/commit/61beb4c47813ce0f64d12e1daf98c90b815f8ef2",
+      "revision_creation_time": "2026-12-06T15:29:25Z"
+    },
     "android_packages_apps_AviumSetup:avium-16.2": {
       "version": "20251203.140148",
       "revision": "0fa5800e1c06b06b5b79c46b0c6f4db4350b2c00",
       "url": "https://github.com/AviumUI/android_packages_apps_AviumSetup/commit/0fa5800e1c06b06b5b79c46b0c6f4db4350b2c00",
       "revision_creation_time": "2025-12-03T14:01:48Z"
+    },
+    "android_packages_apps_AviumSmartSideBar:avium-16.2": {
+      "version": "20261206.135100",
+      "revision": "a913ae44e62c691d558da9935461a65d202c09a4",
+      "url": "https://github.com/AviumUI/android_packages_apps_AviumSmartSidebar/commit/a913ae44e62c691d558da9935461a65d202c09a4",
+      "revision_creation_time": "2026-12-06T13:51:00Z"
     },
     "android_packages_apps_AviumSystemUIEX:avium-16.2": {
       "version": "20261020.105509",
@@ -241,6 +253,12 @@
       "url": "https://github.com/AviumUI/android_packages_modules_Connectivity/commit/c29f9929063f9e9eb47c792f08bfb05132432488",
       "revision_creation_time": "2026-09-19T14:30:42Z"
     },
+    "android_packages_modules_IntentResolver:avium-16.2": {
+      "version": "20261025.124644",
+      "revision": "c20e738b562199a7bcaf48e2964ec467e6be96ad",
+      "url": "https://github.com/AviumUI/android_packages_modules_IntentResolver/commit/c20e738b562199a7bcaf48e2964ec467e6be96ad",
+      "revision_creation_time": "2026-10-25T12:46:44Z"
+    },
     "android_packages_modules_Nfc:avium-16.2": {
       "version": "20260922.234448",
       "revision": "5bd0b62426abaab03f7ba359fe751bbfd5e19fcd",
@@ -248,10 +266,16 @@
       "revision_creation_time": "2026-09-22T23:44:48Z"
     },
     "android_packages_modules_Wifi:avium-16.2": {
-      "version": "20260922.234715",
-      "revision": "66976f96bf3c78d92ea70832eda01f9f5f4114c7",
-      "url": "https://github.com/AviumUI/android_packages_modules_Wifi/commit/66976f96bf3c78d92ea70832eda01f9f5f4114c7",
-      "revision_creation_time": "2026-09-22T23:47:15Z"
+      "version": "20261018.140300",
+      "revision": "f4f1ba6bb35acb7386fdce0f878f7e0d64aa14d0",
+      "url": "https://github.com/AviumUI/android_packages_modules_Wifi/commit/f4f1ba6bb35acb7386fdce0f878f7e0d64aa14d0",
+      "revision_creation_time": "2026-10-18T14:03:00Z"
+    },
+    "android_packages_modules_common:avium-16.2": {
+      "version": "20261022.234608",
+      "revision": "af8c9b7334294a2932c4f1e2a5abd182b685be9f",
+      "url": "https://github.com/AviumUI/android_packages_modules_common/commit/af8c9b7334294a2932c4f1e2a5abd182b685be9f",
+      "revision_creation_time": "2026-10-22T23:46:08Z"
     },
     "android_packages_overlays_Lineage:avium-16.2": {
       "version": "20260311.171048",
