@@ -28,6 +28,11 @@ source = "github"
 github = "AviumUI/android_device_lineage_sepolicy"
 branch = "avium-16.2"
 
+["android_external_wpa_supplicant_8:avium-16.2"]
+source = "github"
+github = "AviumUI/android_external_wpa_supplicant_8"
+branch = "avium-16.2"
+
 ["android_frameworks_av:avium-16.2"]
 source = "github"
 github = "AviumUI/android_frameworks_av"
@@ -208,6 +213,11 @@ source = "github"
 github = "AviumUI/android_packages_apps_Via"
 branch = "avium-16.2"
 
+["android_packages_modules_AviumPopUpView:avium-16.2"]
+source = "github"
+github = "AviumUI/android_packages_modules_AviumPopUpView"
+branch = "avium-16.2"
+
 ["android_packages_modules_common:avium-16.2"]
 source = "github"
 github = "AviumUI/android_packages_modules_common"
@@ -228,6 +238,11 @@ source = "github"
 github = "AviumUI/android_packages_modules_Nfc"
 branch = "avium-16.2"
 
+["android_packages_modules_Permission:avium-16.2"]
+source = "github"
+github = "AviumUI/android_packages_modules_Permission"
+branch = "avium-16.2"
+
 ["android_packages_modules_Wifi:avium-16.2"]
 source = "github"
 github = "AviumUI/android_packages_modules_Wifi"
@@ -246,6 +261,11 @@ branch = "avium-16.2"
 ["android_system_core:avium-16.2"]
 source = "github"
 github = "AviumUI/android_system_core"
+branch = "avium-16.2"
+
+["android_system_keymaster:avium-16.2"]
+source = "github"
+github = "AviumUI/android_system_keymaster"
 branch = "avium-16.2"
 
 ["android_system_netd:avium-16.2"]
