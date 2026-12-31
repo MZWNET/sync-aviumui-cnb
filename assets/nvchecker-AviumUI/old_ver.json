@@ -56,10 +56,10 @@
       "revision_creation_time": "2026-01-26T13:50:18Z"
     },
     "android_frameworks_native:avium-16.2": {
-      "version": "20261210.051723",
-      "revision": "806c3053e3b45238ba69e8e3e6918a179cbbafae",
-      "url": "https://github.com/AviumUI/android_frameworks_native/commit/806c3053e3b45238ba69e8e3e6918a179cbbafae",
-      "revision_creation_time": "2026-12-10T05:17:23Z"
+      "version": "20261228.163954",
+      "revision": "59f352637f6414f52a89633bc6f9e787838401c1",
+      "url": "https://github.com/AviumUI/android_frameworks_native/commit/59f352637f6414f52a89633bc6f9e787838401c1",
+      "revision_creation_time": "2026-12-28T16:39:54Z"
     },
     "android_frameworks_opt_telephony:avium-16.2": {
       "version": "20261210.051841",
